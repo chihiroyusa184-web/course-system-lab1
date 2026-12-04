@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>学生登录 · 实验一高校选课系统</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/login.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content"><span class="brand">高校选课系统</span><span class="header-note">学生入口</span></div>
+  </header>
+  <main class="login-main">
+    <section class="login-panel" aria-labelledby="login-title">
+      <h1 id="login-title">登录选课系统</h1>
+      <p class="intro">使用学号和密码登录，查看有剩余名额的课程。</p>
+      <form id="login-form" action="./api/login" method="post" novalidate>
+        <label for="student-id">学号</label>
+        <input id="student-id" name="studentId" autocomplete="username" inputmode="text" spellcheck="false" required aria-describedby="login-message">
+        <label for="password">密码</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required aria-describedby="login-message">
+        <button id="login-button" type="submit">登录</button>
+      </form>
+      <p id="login-message" class="message" role="status" aria-live="polite"></p>
+    </section>
+    <noscript><p class="message error">请启用浏览器的 JavaScript 后使用本系统。</p></noscript>
+  </main>
+</body>
+</html>
